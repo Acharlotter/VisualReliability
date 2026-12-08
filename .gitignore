@@ -1,0 +1,21 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local Python environments and configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Notebook checkpoints and local files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
